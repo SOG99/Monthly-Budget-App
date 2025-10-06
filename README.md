@@ -24,7 +24,7 @@ A modern, feature-rich budget tracking application built with React, TypeScript,
 
 1. Clone the repository
 ```bash
-git clone [your-repo-url]
+git clone https://github.com/SOG99/Monthly-Budget-App.git
 cd monthly-budget-app
 ```
 
